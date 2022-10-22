@@ -22,5 +22,10 @@ Aquí ira el diagrama de la interacción de los modelos, controladores y rutas (
 
 En el page [Modelo_Entidades](https://github.com/JordanRendon/c13-app-back-Aqua/wiki/Modelo_Entidades) encontraras la información de la creación de las entidades de C13 app.
 
+### Lógica del negocio
+
+- [Usuario publico](https://github.com/JordanRendon/c13-app-back-Aqua/wiki/L%C3%B3gica-del-negocio#el-usuario-p%C3%BAblico-sin-rol-puede)
+- [Usuario estudiante](https://github.com/JordanRendon/c13-app-back-Aqua/wiki/L%C3%B3gica-del-negocio#el-usuario-estudiante-student_role-puede)
+- [Usuario administrador](https://github.com/JordanRendon/c13-app-back-Aqua/wiki/L%C3%B3gica-del-negocio#el-usuario-administrador-admin_role-puede)
 
 
