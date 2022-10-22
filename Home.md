@@ -20,4 +20,7 @@ Aquí ira el diagrama de la interacción de los modelos, controladores y rutas (
 
 ### Modelo-Entidades
 
+En el page [Modelo_Entidades](https://github.com/JordanRendon/c13-app-back-Aqua/wiki/Modelo_Entidades) encontraras la información de la creación de las entidades de C13 app.
+
+
 
