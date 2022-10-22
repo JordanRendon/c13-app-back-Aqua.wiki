@@ -1,0 +1,1 @@
+ El próximo link mostrara una tabla de como podemos enviar y recibir peticiones al Api C13 App, [Formas de enviar y recibir peticiones](https://github.com/codigoc13/c13-app-back/wiki/Formas-de-enviar-y-recibir-datos-en-las-peticiones).
