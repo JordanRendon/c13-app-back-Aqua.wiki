@@ -1,6 +1,6 @@
 # C13 App Back - Proyecto Integrador Node JS
 
-Este es el trabajo realizado por del equipo Aqua conformador por los estudiantes: 
+Este es el trabajo realizado por del equipo Aqua, conformado por los estudiantes: 
 Jordan Rendón Y Sandra Zuñiga, donde mostraremos el código, la planeación, la lógica, sus diseños, etc.
 Para la creación API-REST back de la página web C13 que gestionara a los participantes,
 las rutas académicas, sus módulos, las noticias de la escuela de programación C13 y artículos que contarán quienes
