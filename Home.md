@@ -14,9 +14,6 @@ Evidenciar la creación de el API-RES Back de C13 App
 
 [c13-app-back](https://github.com/JordanRendon/c13-app-back-Aqua)
 
-### Diagrama
-
-Aquí ira el diagrama de la interacción de los modelos, controladores y rutas (endpoints) que describa la lógica del negocio.
 
 ### Modelo-Entidades
 
