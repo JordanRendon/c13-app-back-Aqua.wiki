@@ -3,4 +3,4 @@ En este [Modelo-Entidades](https://github.com/codigoc13/c13-app-back/wiki/Modelo
 Para este Esquema utilizaremos la librería de [Mongoose](https://mongoosejs.com/), la cual generara por defecto el id de cada entidad.
 
 
-![Modelos_entidades _Aqua drawio (5)](https://user-images.githubusercontent.com/105325805/197656505-f77f5623-c175-477b-9da6-0b8f0bdc3674.png)
+
